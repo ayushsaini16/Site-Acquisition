@@ -1,0 +1,49 @@
+.all-tasks-table-wrapper {
+  /* wrapper styles if needed, mostly handled inline now */
+}
+
+.all-tasks-table {
+  width: max-content;
+  border-collapse: collapse;
+}
+
+.all-tasks-table th, .all-tasks-table td {
+  padding: 0 16px;
+  height: 48px;
+  border-bottom: 1px solid #e2e8f0;
+  border-right: 1px solid #f1f5f9;
+  font-size: 11.5px;
+  white-space: nowrap;
+  background: white;
+  text-align: left;
+}
+
+.all-tasks-table th {
+  border-bottom: 2px solid #e2e8f0;
+  vertical-align: middle;
+  font-size: 12.5px;
+}
+
+.btn-assign {
+  background: #4ade80;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: none;
+  font-weight: 600;
+  font-size: 11px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.btn-unassign {
+  background: #fb923c;
+  color: white;
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: none;
+  font-weight: 600;
+  font-size: 11px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
